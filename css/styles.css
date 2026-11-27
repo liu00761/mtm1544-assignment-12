@@ -56,7 +56,7 @@ article img {
 
 p {color: var(--primary-color);font-family: DM Sans, system-ui, sans-serif; line-height: 1,5; max-width: 65ch; margin-left: 2rem;}
 h1 {color: var(--primary-color);font-family: Aboreto, system-ui, sans-serif; line-height: 1.2; margin-left: 2rem;}
-h2 {color: var(--primary-color);font-family: Aboreto, system-ui, sans-serif; line-height: 1.2; font-size: 1.8rem; max-width: 65ch; margin-left: 2rem; text-decoration: none;}
+h2 {color: var(--primary-color);font-family: DM Sans, system-ui, sans-serif; line-height: 1.2; font-size: 1.5rem; max-width: 65ch; margin-left: 2rem; text-decoration: none;}
 
 .visually-hidden {
   position: absolute;
@@ -166,15 +166,6 @@ a.logo{
     max-width: 100%;
 }
 
-.asidetext {
-    color: var(--primary-color);
-    font-family: EB Garamond, system-ui, sans-serif; 
-    font-weight: 600;
-    line-height: var(--line-height);
-    font-size: 2rem;
-    text-align: center;
-}
-
 a.link {
     color: var(--linktext-color);
     text-decoration: underline;
@@ -208,7 +199,7 @@ article img {
 }
 
 footer {
-    background-color: var(--tertiary-color);
+    background-color: var(--primary-color);
 }
 
 footer {
@@ -237,8 +228,12 @@ footer {
 form {
     display: flex;
     flex-direction: column;
-    max-width: 30rem;
+    max-width: 70rem;
     margin-left: var(--left-margin);
+}
+
+.formsection{
+    margin: var(--small-padding);
 }
 
 /* important to have and one of the only good uses of !important because it has to override everything of someone has reduced motion settings.*/
