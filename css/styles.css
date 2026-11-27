@@ -55,8 +55,8 @@ article img {
 }
 
 p {color: var(--primary-color);font-family: DM Sans, system-ui, sans-serif; line-height: 1,5; max-width: 65ch; margin-left: 2rem;}
-h1 {color: var(--primary-color);font-family: Aboreto, system-ui, sans-serif; line-height: 1.2; margin-left: 2rem;}
-h2 {color: var(--primary-color);font-family: DM Sans, system-ui, sans-serif; line-height: 1.2; font-size: 1.5rem; max-width: 65ch; margin-left: 2rem; text-decoration: none;}
+h1 {color: var(--primary-color);font-family: DM Sans, system-ui, sans-serif; line-height: 1.2; margin-left: 2rem;}
+h2 {color: var(--primary-color);font-family: Aboreto, system-ui, sans-serif; line-height: 1.2; font-size: 1.8rem; max-width: 65ch; margin-left: 2rem; text-decoration: none;}
 
 .visually-hidden {
   position: absolute;
