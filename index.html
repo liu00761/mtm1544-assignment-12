@@ -36,7 +36,7 @@
 </head>
 <body>
     <a href="#indexmain" class="visually-hidden">Skip to main content</a>
-    <header>
+    <header class="homepage">
         <nav>
             <a class="logo" href="index.html">Moon and Marigold</a>
             <ul class="navbar">
@@ -50,11 +50,12 @@
     </header>
     <main id="indexmain">
         <section class="hero">
-            <div class="heroimage">
-                <img src="images/hero-desktop.jpeg" alt="a mix of dark purple flowers, long orange stamens, little white flowers, and dark round leaves">
-            </div>
+            <picture class="heroimage">
+                <source media="(min-width:767px)" srcset="images/hero-desktop.jpeg">
+                <source media="(min-width:365px)" srcset="images/hero-mobile.jpeg">
+                 <img src="images/hero-desktop.jpeg" alt="alt="a mix of dark purple flowers, long orange stamens, little white flowers, and dark round leaves"">
+            </picture>
             <div class="herotext">
-                <!-- real section -->
                 <h2>Flowers for Fall</h2>
                 <p>A little magic in every bloom</p>
                 <button><a class="cta" href="featured.html">Shop Now</a></button>
@@ -76,6 +77,11 @@
                     <p>79.99</p>
                 </article>
                 <article class="card">
+                    <img src="images/flowers-red.jpg" alt="moody red and pink roses with dark leaves in a dark themed bouquet">
+                    <p>Venus Morning</p>
+                    <p>79.99</p>
+                </article>
+                <article class="card">
                     <img src="images/flowers-bouquet.jpg" alt="moody red and pink roses with light green baby leaves">
                     <p>Autumn Fairy</p>
                     <p>59.99</p>
@@ -94,6 +100,11 @@
                 <article class="card">
                     <img src="images/flowers-lightpink.jpg" alt="brigt pink roses and light green round leaves with baby blooms and dried white stems">
                     <p>Taurus</p>
+                    <p>59.99</p>
+                </article>
+                <article class="card">
+                    <img src="images/flowers-lightpink.jpg" alt="brigt pink roses and light green round leaves with baby blooms and dried white stems">
+                    <p>Scorpio</p>
                     <p>59.99</p>
                 </article>
                 <article class="card">

@@ -14,7 +14,7 @@
     --linktext-color: #4c326e; 
 }
 
-@media (prefers-color-scheme: dark) {
+/* @media (prefers-color-scheme: dark) {
     :root {
     --primary-color: #f6f3ea;
     --light-color:  #f6f3ea;
@@ -28,8 +28,7 @@
     --left-margin: 2rem;
     --linktext-color: #f6f3ea;
     }
-    /* colour contrast between text and background remain over 4.5:1 as per WCAG */
-}
+} */
 
 /* every tabbable element is visible when tabbed to, no custom focus outlines needed.
  all font sizes, padding, and max-width set to rem or ch 
@@ -48,10 +47,6 @@ body {
 
 a {
     text-decoration: none;
-}
-
-.heroimage img {
-    max-width: 100%;
 }
 
 article img {
@@ -86,6 +81,10 @@ h2 {color: var(--primary-color);font-family: Aboreto, system-ui, sans-serif; lin
     outline: 3px;       
 } */
 
+header {
+    background-color: var(--primary-color);
+}
+
 nav {
     display: flex;
     flex-direction: column;
@@ -99,7 +98,7 @@ a.logo{
     font-family: Aboreto, system-ui, sans-serif;
     font-size: var(--left-margin);
     text-decoration: none;
-    color: var(--primary-color);
+    color: var(--background-color);
     text-align: center;
     margin-top: var(--small-padding);
 }
@@ -114,7 +113,7 @@ a.logo{
 }
 
 .navbar li a {
-    color: var(--primary-color);
+    color: var(--background-color);
     text-decoration: none;
     font-family: DM Sans, system-ui, sans-serif;
 }
@@ -125,30 +124,16 @@ a.logo{
 
 .hero {
     margin: 0;
-}
-
-.heroimage {
-    margin: 0;
-}
-
-/* why is there sitll a space between the hero image and the banner?????? */
-
-.asidetext {
-    color: var(--primary-color);
-    font-family: EB Garamond, system-ui, sans-serif; 
-    font-weight: 600;
-    line-height: var(--line-height);
-    font-size: 2rem;
-    text-align: center;
-}
-
-a.link {
-    color: var(--linktext-color);
-    text-decoration: underline;
+    position: relative;
+    width: 100vw;
 }
 
 .herotext {
-    background-color: var(--tertiary-color);
+    position: absolute;
+    z-index: 1;
+    bottom: var(--left-margin);
+    left: var(--left-margin);
+    width: 100vw;
     margin: 0;
     padding-top: var(--small-padding-2);
     padding-bottom: var(--small-padding-2);
@@ -173,6 +158,28 @@ a.link {
     /* & nesting */
 }
 
+.heroimage {
+    margin: 0;
+    width: 100vw;
+}
+.heroimage img {
+    max-width: 100%;
+}
+
+.asidetext {
+    color: var(--primary-color);
+    font-family: EB Garamond, system-ui, sans-serif; 
+    font-weight: 600;
+    line-height: var(--line-height);
+    font-size: 2rem;
+    text-align: center;
+}
+
+a.link {
+    color: var(--linktext-color);
+    text-decoration: underline;
+}
+
 p a .paragraphlink {
     text-decoration: underline;
 }
@@ -183,6 +190,7 @@ p a .paragraphlink {
     gap: var(--small-padding-2);
     padding: var(--small-padding-2);
     justify-content: center;
+    flex-wrap: wrap;
 }
 
 article img {
@@ -192,6 +200,8 @@ article img {
 
 .card{
     justify-content: center;
+    min-width: 10rem;
+    max-width: 20vw;
 }
 .card p {
     line-height: 0.5rem;
@@ -221,6 +231,7 @@ footer {
     flex-wrap: none;
     justify-content: space-between;
     }
+    .heroimage
 }
 
 form {
