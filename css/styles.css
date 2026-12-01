@@ -10,7 +10,8 @@
     --small-padding: 1rem;
     --line-height: 1.2rem;
     --small-padding-2: 1.5rem;
-    --left-margin: 2rem;
+    --medium-margin: 2rem;
+    --large-margin: 3rem;
     --linktext-color: #4c326e; 
 }
 
@@ -55,7 +56,7 @@ article img {
 }
 
 p {color: var(--primary-color);font-family: DM Sans, system-ui, sans-serif; line-height: 1,5; max-width: 65ch; margin-left: 2rem;}
-h1 {color: var(--primary-color);font-family: DM Sans, system-ui, sans-serif; line-height: 1.2; margin-left: 2rem;}
+h1 {color: var(--primary-color);font-family: DM Sans, system-ui, sans-serif; line-height: 1.2; margin-left: 2rem; margin-top: var(--medium-margin);}
 h2 {color: var(--primary-color);font-family: Aboreto, system-ui, sans-serif; line-height: 1.2; font-size: 1.8rem; max-width: 65ch; margin-left: 2rem; text-decoration: none;}
 
 .visually-hidden {
@@ -96,7 +97,7 @@ nav {
 
 a.logo{
     font-family: Aboreto, system-ui, sans-serif;
-    font-size: var(--left-margin);
+    font-size: var(--medium-margin);
     text-decoration: none;
     color: var(--background-color);
     text-align: center;
@@ -131,8 +132,8 @@ a.logo{
 .herotext {
     position: absolute;
     z-index: 1;
-    bottom: var(--left-margin);
-    left: var(--left-margin);
+    bottom: var(--medium-margin);
+    left: var(--medium-margin);
     width: 100vw;
     margin: 0;
     padding-top: var(--small-padding-2);
@@ -145,7 +146,7 @@ a.logo{
     background-color: var(--accent-color);
     border: none;
     padding: 0.5rem;
-    margin-left: var(--left-margin);
+    margin-left: var(--medium-margin);
     border-radius: 6px;
     a {
         text-decoration: none; 
@@ -173,6 +174,14 @@ a.link {
 
 p a .paragraphlink {
     text-decoration: underline;
+}
+
+.productype {
+    margin-left: var(--large-margin);
+}
+
+.featured, .horoscope {
+    padding-top: var(--small-padding);
 }
 
 .carousel {
@@ -207,7 +216,7 @@ footer {
         font-family: Aboreto;
         color: var(--light-color);
         font-size: 1.3rem;
-        margin-left: var(--left-margin);
+        margin-left: var(--medium-margin);
     }
     p {
         color: var(--light-color);
@@ -229,7 +238,7 @@ form {
     display: flex;
     flex-direction: column;
     max-width: 70rem;
-    margin-left: var(--left-margin);
+    margin-left: var(--medium-margin);
 }
 
 .formsection{
